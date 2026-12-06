@@ -32,7 +32,7 @@ The main objective is to demonstrate how Machine Learning techniques can be appl
 - Seaborn – Statistical data visualization.
 - Scikit-learn – Machine Learning model development and evaluation.
 
-## 🤖 Machine Learning Algorithms
+##  Machine Learning Algorithms
 
 The project implements the following classification algorithms:
 
@@ -100,7 +100,7 @@ Open `credit_wise.ipynb.ipynb` in Jupyter Notebook and execute the cells sequent
 
 Make sure the dataset `loan approval data.csv` is available in the same project directory.
 
-## 📈 Model Evaluation
+##  Model Evaluation
 
 The classification models can be evaluated using the following performance metrics:
 
