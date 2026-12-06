@@ -1,6 +1,6 @@
-# 🏦 Credit Wise – Loan Approval Prediction System
+#  Credit Wise – Loan Approval Prediction System
 
-## 📌 Project Overview
+## Project Overview
 
 **Credit Wise – Loan Approval Prediction System** is a Machine Learning project that predicts whether a loan application is likely to be approved or rejected based on applicant information and financial details.
 
@@ -8,7 +8,7 @@ The project uses classification algorithms to analyze historical loan applicatio
 
 The main objective is to demonstrate how Machine Learning techniques can be applied to automate loan approval predictions and support data-driven decision-making in the banking and financial sector.
 
-## 🎯 Project Objectives
+##  Project Objectives
 
 - Build a Machine Learning model to predict loan approval status.
 - Analyze applicant details and financial information.
@@ -42,7 +42,7 @@ KNN is a supervised Machine Learning algorithm that predicts the class of a new 
 ### 2. Naive Bayes
 Naive Bayes is a probabilistic classification algorithm based on Bayes' Theorem. It predicts the class based on the probability of different input features.
 
-## 📊 Project Workflow
+##  Project Workflow
 
 1. **Dataset Loading:** Import the loan approval dataset using Pandas.
 2. **Data Exploration:** Examine the dataset structure, columns, and statistical information.
@@ -54,7 +54,7 @@ Naive Bayes is a probabilistic classification algorithm based on Bayes' Theorem.
 8. **Model Prediction:** Generate predictions using the trained models.
 9. **Model Evaluation:** Evaluate and compare model performance using suitable metrics.
 
-## 📁 Project Structure
+##  Project Structure
 
 ```text
 Credit-Wise-Loan-Prediction-System/
@@ -110,7 +110,7 @@ The classification models can be evaluated using the following performance metri
 - **F1-Score:** Provides a balance between precision and recall.
 - **Confusion Matrix:** Shows the correct and incorrect classification results.
 
-## 🚀 Future Enhancements
+##  Future Enhancements
 
 - Implement additional algorithms such as Logistic Regression, Decision Tree, and Random Forest.
 - Perform hyperparameter tuning to improve model performance.
@@ -118,19 +118,19 @@ The classification models can be evaluated using the following performance metri
 - Allow users to enter applicant details and receive loan approval predictions.
 - Improve model interpretability and evaluate potential prediction bias.
 
-## 📄 Project Documentation
+##  Project Documentation
 
 Detailed project documentation is available in:
 
 `Credit_Wise_Project.pdf.pdf`
 
-## 👨‍💻 Author
+## Author
 
 **Gaurav Ghosh**
 
 - GitHub: [itsReek](https://github.com/itsReek)
 - LinkedIn: [Gaurav Ghosh](https://www.linkedin.com/in/gaurav-ghosh-616b31296/)
 
-## ⚠️ Disclaimer
+##  Disclaimer
 
 This project is developed for educational and learning purposes. Its predictions are not actual financial or loan approval decisions.
