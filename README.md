@@ -1,1 +1,1 @@
-# Credit-Wise-Loan-Prediction-System
+Loan Approval Prediction using Machine Learning
